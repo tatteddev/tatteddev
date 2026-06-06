@@ -112,7 +112,7 @@ I like systems that are easy to reason about, tools that reduce friction, and do
   <br />
   <br />
 
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=tatteddev&hide_border=true&background=0d1117&ring=7c3aed&fire=ff00cc&currStreakLabel=00d9ff&sideLabels=c9d1d9&dates=8b949e&sideNums=f0f6fc&currStreakNum=f0f6fc" alt="TATTEDDEV GitHub streak stats" />
+  <img src="https://streak-stats.demolab.com?user=tatteddev&hide_border=true&background=0d1117&ring=7c3aed&fire=ff00cc&currStreakLabel=00d9ff&sideLabels=c9d1d9&dates=8b949e&sideNums=f0f6fc&currStreakNum=f0f6fc" alt="TATTEDDEV GitHub streak stats" />
 
   <br />
   <br />
